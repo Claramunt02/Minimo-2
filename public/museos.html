@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="css/estilo.css">
+    <title>El Golpe - Museos</title>
+    <script src="js/api.js" defer></script>
+    <script src="js/museos.js" defer></script>
+</head>
+<body>
+<header class="cabecera">
+    <a class="logo" href="index.html">EL GOLPE</a>
+    <nav>
+        <a href="museos.html">Museos</a>
+        <a href="tienda.html">Tienda</a>
+        <a href="login.html">Iniciar sesión</a>
+    </nav>
+</header>
+<main>
+<h1>Museos</h1>
+
+<h2>Elige un museo</h2>
+<table>
+    <thead>
+    <tr><th>Museo</th><th>Dificultad</th><th>Obra</th><th>Recompensa</th><th></th></tr>
+    </thead>
+    <tbody id="tablaMuseos"></tbody>
+</table>
+
+<div id="detalle" hidden>
+    <h2 id="detalleNombre"></h2>
+    <p id="detalleInfo"></p>
+    <div id="mapa"></div>
+    <p>
+        <b style="color:green">E</b> entrada ·
+        <b style="color:goldenrod">O</b> obra ·
+        <b style="color:red">G</b> guardia ·
+        <b style="color:purple">C</b> cámara
+    </p>
+    <table>
+        <thead>
+        <tr><th>Vigilante</th><th>Posición (x, y)</th><th>Mira hacia</th><th>Ruta</th></tr>
+        </thead>
+        <tbody id="tablaVigilantes"></tbody>
+    </table>
+</div>
+
+<p id="mensaje"></p>
+</main>
+</body>
+</html>

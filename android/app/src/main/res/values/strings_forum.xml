@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Fòrum de la banda (EJ6) -->
+    <string name="main_anar_forum">Fòrum de la banda</string>
+    <string name="forum_titol">Fòrum</string>
+</resources>
